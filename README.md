@@ -3,7 +3,7 @@
 
 Welcome to my repository! 
 
-This repository contains my programming work, laboratory exercises, and academic projects completed during my Bachelor of Engineering in Electronics and Communication Engineering (ECE).
+This repository contains my programming work completed during my Bachelor of Engineering in Electronics and Communication Engineering (ECE).
 
 ##  Contents
 
